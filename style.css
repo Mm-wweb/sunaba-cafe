@@ -1,0 +1,137 @@
+body {
+  margin: 0;
+  font-family: "Yu Mincho", "游明朝", serif;
+  background: #f5f2eb;
+}
+
+/* ヘッダー */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #fff;
+  position: relative;
+}
+
+/* ハンバーガー */
+.hamburger {
+  width: 30px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  height: 3px;
+  background: #333;
+  margin: 6px 0;
+}
+
+/* ナビ */
+.nav {
+  position: absolute;
+  top: 60px;
+  right: 0;
+  background: white;
+  width: 200px;
+  display: none;
+}
+
+.nav.active {
+  display: block;
+}
+
+.nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+.nav li {
+  padding: 15px;
+  border-bottom: 1px solid #ccc;
+}
+
+/* メイン */
+.hero {
+  height: 300px;
+  background: url("images/main.jpg") center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+/* ギャラリー */
+.gallery-grid {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.gallery img {
+  width: 60%;
+  max-width: 250px;
+}
+
+/* メニュー */
+.menu-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.menu-card {
+  background: white;
+  padding: 24px;
+  width: 240px;
+}
+
+.menu-card img {
+  width: 50%;
+}
+
+/* 店舗情報 */
+.info-content {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+iframe {
+  width: 300px;
+  height: 200px;
+  border: none;
+}
+/* ===== 見出し中央揃え（追加） ===== */
+.gallery h2,
+.menu-section h2,
+.info h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.gallery,
+.menu-section,
+.info {
+  text-align: center;
+}
+/* オーナー */
+.owner {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.owner-content {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.owner img {
+  width: 200px;
+  border-radius: 10px;
+}
+html {
+  scroll-behavior: smooth;
+}
