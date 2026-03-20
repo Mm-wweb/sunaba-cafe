@@ -178,7 +178,7 @@ html {
   }
 }
 /* ===== スマホ対応 ===== */
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 780px) {
 
   /* ① ハンバーガー＆メニュー文字 */
   .hamburger {
