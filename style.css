@@ -135,3 +135,103 @@ iframe {
 html {
   scroll-behavior: smooth;
 }
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.typing {
+  display: inline-block;
+  font-size: 36px;
+  color: white;
+
+  white-space: nowrap;
+  overflow: hidden;
+
+  border-right: 3px solid white;
+
+  width: 0;
+  margin: 0 auto;
+
+  animation:
+    typing 3s steps(20, end) forwards,
+    blink 0.8s step-end 3.5s 3,
+    hideCursor 0s 3.5s forwards;
+}
+
+/* タイピング */
+@keyframes typing {
+  from { width: 0; }
+  to   { width: 13ch; } /* 文字数に合わせる */
+}
+
+/* カーソル点滅 */
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+/* カーソルを消す */
+@keyframes hideCursor {
+  to {
+    border-right: none;
+  }
+}
+/* ===== スマホ対応 ===== */
+@media screen and (max-width: 768px) {
+
+  /* ① ハンバーガー＆メニュー文字 */
+  .hamburger {
+    width: 40px;
+  }
+
+  .hamburger span {
+    height: 4px;
+  }
+
+  .nav a {
+    font-size: 17px;
+  }
+
+  /* ② 店主の想い（縦並び＆文字サイズ） */
+  .owner-content {
+    flex-direction: column;
+  }
+
+  .owner p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .owner img {
+    width: 80%;
+  }
+
+  /* ③ ギャラリー（縦並び） */
+  .gallery-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .gallery img {
+    width: 90%;
+  }
+
+  /* ③ メニュー（縦並び） */
+  .menu-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu-card {
+    width: 90%;
+  }
+
+  .menu-card img {
+    width: 100%;
+  }
+}
+.gallery img,
+.menu-card {
+  margin-bottom: 20px;
+}
